@@ -1,0 +1,80 @@
+name: Profile artwork
+
+on:
+  schedule:
+    # 每天上海时间 07:23 更新，避开整点。
+    - cron: '23 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile.yml
+      - .github/skyline.mjs
+
+permissions:
+  contents: read
+concurrency:
+  group: profile-artwork
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Draw the last 52 weeks
+        run: node .github/skyline.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Animate the contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            art/snake.svg?color_snake=#5736b7&color_dots=#f0eef8,#d9cef9,#b69af1,#936adf,#6345c4
+            art/snake-dark.svg?palette=github-dark&color_snake=#79f3ce&color_dots=#202334,#494076,#7558ac,#ac8beb,#decaff
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: profile-art
+          path: art/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  # 写权限只给发布任务。插件在上面的只读任务运行。
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+      - name: Select the generated assets branch
+        run: |
+          if git show-ref --quiet --verify refs/remotes/origin/profile-assets; then
+            git switch --track origin/profile-assets
+          else
+            git switch --orphan profile-assets
+          fi
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: profile-art
+          path: art
+      - name: Publish changed images only
+        run: |
+          for f in art/skyline.svg art/snake.svg art/snake-dark.svg; do
+            test -s "$f"
+            grep -q '<svg' "$f"
+            grep -q '</svg>' "$f"
+          done
+          git add -- art/skyline.svg art/snake.svg art/snake-dark.svg
+          if git diff --staged --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m 'Refresh profile artwork'
+          git push origin HEAD:refs/heads/profile-assets
