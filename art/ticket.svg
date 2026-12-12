@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="302" viewBox="0 0 936 302" role="img" aria-labelledby="title desc">
+  <title id="title">Lilac · 近 52 周的贡献日历</title>
+  <desc id="desc">2025-12-14 至 2026-12-12。按活跃天数统计，周一 10 天，周二 7 天，周三 12 天，周四 7 天，周五 14 天，周六 11 天，周日 10 天。连续贡献最长 12 天，10/28 – 11/08。</desc>
+  <style>
+    text{font-family:system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+    @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+    @keyframes drive{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+    @keyframes lights{50%{fill:#fff9bd}}
+    .bar{animation:grow .6s ease-out backwards}
+    .engine{animation:drive 1.5s steps(2) infinite}
+    .lamps{animation:lights 1.5s ease-in-out infinite}
+    @media(prefers-reduced-motion:reduce){.bar,.engine,.lamps{animation:none}}
+  </style>
+  <defs>
+    <clipPath id="paper"><rect width="936" height="302" rx="21"/></clipPath>
+    <mask id="cuts">
+      <rect width="100%" height="100%" fill="white"/>
+      <circle cx="624" cy="0" r="15"/>
+      <circle cx="624" cy="302" r="15"/>
+    </mask>
+    <pattern id="ridges" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="2" fill="#fff4e4" y="8"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#paper)" mask="url(#cuts)">
+  <rect width="100%" height="100%" fill="#fff4e4"/>
+  <rect x="624" y="0" width="100%" height="100%" fill="#d4c5fc"/>
+  <path d="M624 16v270" stroke="#674e91" opacity=".6" stroke-width="2" stroke-dasharray="7 6"/>
+  <path d="M36 73H588" stroke="#362655" stroke-width="2"/>
+  <text x="35" y="49" text-anchor="start" fill="#302555" font-weight="750" font-size="25">活跃天数</text>
+  <text x="588" y="48" text-anchor="end" fill="#685878" font-weight="500" font-size="20">2025.12.14  —  2026.12.12</text>
+<g transform="translate(78,230)">
+      <g class="bar" style="animation-delay:0ms">
+        <rect x="-21" y="-79" width="42" height="79" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-79" width="42" height="79" fill="url(#ridges)"/>
+      </g>
+      <text x="0" y="-89" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">10</text>
+      <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周一</text>
+    </g>
+<g transform="translate(156,230)">
+      <g class="bar" style="animation-delay:55ms">
+        <rect x="-21" y="-55" width="42" height="55" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-55" width="42" height="55" fill="url(#ridges)"/>
+      </g>
+      <text x="0" y="-65" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">7</text>
+      <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周二</text>
+    </g>
+<g transform="translate(234,230)">
+      <g class="bar" style="animation-delay:110ms">
+        <rect x="-21" y="-94" width="42" height="94" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-94" width="42" height="94" fill="url(#ridges)"/>
+      </g>
+      <text x="0" y="-104" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">12</text>
+      <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周三</text>
+    </g>
+<g transform="translate(312,230)">
+      <g class="bar" style="animation-delay:165ms">
+        <rect x="-21" y="-55" width="42" height="55" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-55" width="42" height="55" fill="url(#ridges)"/>
+      </g>
+      <text x="0" y="-65" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">7</text>
+      <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周四</text>
+    </g>
+<g transform="translate(390,230)">
+      <g class="bar" style="animation-delay:220ms">
+        <rect x="-21" y="-110" width="42" height="110" rx="4" fill="#d64e43"/>
+        <rect x="-21" y="-110" width="42" height="110" fill="url(#ridges)"/>
+      </g>
+      <text x="0" y="-120" text-anchor="middle" fill="#ac3428" font-weight="750" font-size="24">14</text>
+      <text x="0" y="37" text-anchor="middle" fill="#ac3428" font-weight="600" font-size="21">周五</text>
+    </g>
+<g transform="translate(468,230)">
+      <g class="bar" style="animation-delay:275ms">
+        <rect x="-21" y="-86" width="42" height="86" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-86" width="42" height="86" fill="url(#ridges)"/>
+      </g>
+      <text x="0" y="-96" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">11</text>
+      <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周六</text>
+    </g>
+<g transform="translate(546,230)">
+      <g class="bar" style="animation-delay:330ms">
+        <rect x="-21" y="-79" width="42" height="79" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-79" width="42" height="79" fill="url(#ridges)"/>
+      </g>
+      <text x="0" y="-89" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">10</text>
+      <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周日</text>
+    </g>
+<g transform="translate(780 24)"><g class="engine"><g shape-rendering="crispEdges" transform="scale(3)">
+    <path fill="#362755" d="M-9 0H9V1H11V3H13V19H12V21H10V23H-10V21H-12V19H-13V3H-11V1H-9Z"/>
+    <path fill="#fcf0db" d="M-9 2H9V3H11V18H-11V3H-9Z"/>
+    <path fill="#8d69d7" d="M-11 12H11V15H-11Z"/>
+    <path fill="#493a77" d="M-9 5H9V12H-9ZM-6 17H6V20H-6Z"/>
+    <path fill="#8bceeb" d="M-8 6H-1V11H-8ZM1 6H8V11H1Z"/>
+    <path fill="#fff" d="M-5 6H-3V7H-4V8H-5V9H-6V10H-7V9H-6V8H-5Z"/>
+    <path fill="#fa8565" d="M-4 3H4V4H-4Z"/>
+    <path class="lamps" fill="#ffbe54" d="M-10 15H-7V17H-10ZM7 15H10V17H7Z"/>
+    <path fill="#362755" d="M-7 23H-4V24H-7ZM4 23H7V24H4ZM-9 24H-6V25H-9ZM6 24H9V25H6ZM-11 25H-8V26H-11ZM8 25H11V26H8Z"/>
+  </g></g></g>
+  <text x="780" y="125" text-anchor="middle" fill="#302555" font-weight="600" font-size="21">最长连续贡献</text>
+  <text x="780" y="190" text-anchor="middle" fill="#34245b" font-weight="750" font-size="51">12 天</text>
+  <text x="780" y="231" text-anchor="middle" fill="#51416c" font-weight="550" font-size="24">10/28 – 11/08</text>
+  <path d="M677 255h206" stroke="#66528e" stroke-width="2"/>
+  <text x="780" y="280" text-anchor="middle" fill="#58407f" font-weight="680" font-size="17">L I L A C　 /　 5 2 W</text>
+  </g></svg>
