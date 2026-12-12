@@ -9,7 +9,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/profile.yml
-      - .github/skyline.mjs
+      - '.github/*.mjs'
 
 permissions:
   contents: read
@@ -25,10 +25,8 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - name: Draw the last 52 weeks
-        run: node .github/skyline.mjs
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Test artwork and calendar calculations
+        run: node --test .github/artwork.test.mjs
       - name: Animate the contribution calendar
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
@@ -36,6 +34,10 @@ jobs:
           outputs: |
             art/snake.svg?color_snake=#5736b7&color_dots=#f0eef8,#d9cef9,#b69af1,#936adf,#6345c4
             art/snake-dark.svg?palette=github-dark&color_snake=#79f3ce&color_dots=#202334,#494076,#7558ac,#ac8beb,#decaff
+      - name: Draw the skyline, lake and ticket
+        run: node .github/skyline.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: profile-art
@@ -67,12 +69,13 @@ jobs:
           path: art
       - name: Publish changed images only
         run: |
-          for f in art/skyline.svg art/snake.svg art/snake-dark.svg; do
+          files=(art/skyline.svg art/skyline-mobile.svg art/ticket.svg art/ticket-mobile.svg art/snake.svg art/snake-dark.svg art/river.svg art/river-dark.svg)
+          for f in "${files[@]}"; do
             test -s "$f"
             grep -q '<svg' "$f"
             grep -q '</svg>' "$f"
           done
-          git add -- art/skyline.svg art/snake.svg art/snake-dark.svg
+          git add -- "${files[@]}"
           if git diff --staged --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
