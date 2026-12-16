@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="624" height="502" viewBox="0 0 624 502" role="img" aria-labelledby="title desc">
   <title id="title">Lilac · 近 52 周的贡献日历</title>
-  <desc id="desc">2025-12-17 至 2026-12-15。按活跃天数统计，周一 9 天，周二 7 天，周三 12 天，周四 7 天，周五 14 天，周六 11 天，周日 10 天。连续贡献最长 12 天，10/28 – 11/08。</desc>
+  <desc id="desc">2025-12-18 至 2026-12-16。按活跃天数统计，周一 9 天，周二 7 天，周三 12 天，周四 7 天，周五 14 天，周六 11 天，周日 10 天。连续贡献最长 12 天，10/28 – 11/08。</desc>
   <style>
     text{font-family:system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
     @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
@@ -28,7 +28,7 @@
   <path d="M16 302h592" stroke="#674e91" opacity=".6" stroke-width="2" stroke-dasharray="7 6"/>
   <path d="M36 73H588" stroke="#362655" stroke-width="2"/>
   <text x="35" y="49" text-anchor="start" fill="#302555" font-weight="750" font-size="25">活跃天数</text>
-  <text x="588" y="48" text-anchor="end" fill="#685878" font-weight="500" font-size="20">2025.12.17  —  2026.12.15</text>
+  <text x="588" y="48" text-anchor="end" fill="#685878" font-weight="500" font-size="20">2025.12.18  —  2026.12.16</text>
 <g transform="translate(78,230)">
       <g class="bar" style="animation-delay:0ms">
         <rect x="-21" y="-71" width="42" height="71" rx="4" fill="#7055ad"/>
