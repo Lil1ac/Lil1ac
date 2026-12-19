@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="936" height="302" viewBox="0 0 936 302" role="img" aria-labelledby="title desc">
   <title id="title">Lilac · 近 52 周的贡献日历</title>
-  <desc id="desc">2025-12-20 至 2026-12-18。按活跃天数统计，周一 9 天，周二 7 天，周三 12 天，周四 7 天，周五 14 天，周六 11 天，周日 10 天。连续贡献最长 12 天，10/28 – 11/08。</desc>
+  <desc id="desc">2025-12-21 至 2026-12-19。按活跃天数统计，周一 9 天，周二 7 天，周三 14 天，周四 8 天，周五 15 天，周六 12 天，周日 11 天。连续贡献最长 12 天，10/28 – 11/08。</desc>
   <style>
     text{font-family:system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
     @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
@@ -28,37 +28,37 @@
   <path d="M624 16v270" stroke="#674e91" opacity=".6" stroke-width="2" stroke-dasharray="7 6"/>
   <path d="M36 73H588" stroke="#362655" stroke-width="2"/>
   <text x="35" y="49" text-anchor="start" fill="#302555" font-weight="750" font-size="25">活跃天数</text>
-  <text x="588" y="48" text-anchor="end" fill="#685878" font-weight="500" font-size="20">2025.12.20  —  2026.12.18</text>
+  <text x="588" y="48" text-anchor="end" fill="#685878" font-weight="500" font-size="20">2025.12.21  —  2026.12.19</text>
 <g transform="translate(78,230)">
       <g class="bar" style="animation-delay:0ms">
-        <rect x="-21" y="-71" width="42" height="71" rx="4" fill="#7055ad"/>
-        <rect x="-21" y="-71" width="42" height="71" fill="url(#ridges)"/>
+        <rect x="-21" y="-66" width="42" height="66" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-66" width="42" height="66" fill="url(#ridges)"/>
       </g>
-      <text x="0" y="-81" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">9</text>
+      <text x="0" y="-76" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">9</text>
       <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周一</text>
     </g>
 <g transform="translate(156,230)">
       <g class="bar" style="animation-delay:55ms">
-        <rect x="-21" y="-55" width="42" height="55" rx="4" fill="#7055ad"/>
-        <rect x="-21" y="-55" width="42" height="55" fill="url(#ridges)"/>
+        <rect x="-21" y="-51" width="42" height="51" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-51" width="42" height="51" fill="url(#ridges)"/>
       </g>
-      <text x="0" y="-65" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">7</text>
+      <text x="0" y="-61" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">7</text>
       <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周二</text>
     </g>
 <g transform="translate(234,230)">
       <g class="bar" style="animation-delay:110ms">
-        <rect x="-21" y="-94" width="42" height="94" rx="4" fill="#7055ad"/>
-        <rect x="-21" y="-94" width="42" height="94" fill="url(#ridges)"/>
+        <rect x="-21" y="-103" width="42" height="103" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-103" width="42" height="103" fill="url(#ridges)"/>
       </g>
-      <text x="0" y="-104" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">12</text>
+      <text x="0" y="-113" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">14</text>
       <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周三</text>
     </g>
 <g transform="translate(312,230)">
       <g class="bar" style="animation-delay:165ms">
-        <rect x="-21" y="-55" width="42" height="55" rx="4" fill="#7055ad"/>
-        <rect x="-21" y="-55" width="42" height="55" fill="url(#ridges)"/>
+        <rect x="-21" y="-59" width="42" height="59" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-59" width="42" height="59" fill="url(#ridges)"/>
       </g>
-      <text x="0" y="-65" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">7</text>
+      <text x="0" y="-69" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">8</text>
       <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周四</text>
     </g>
 <g transform="translate(390,230)">
@@ -66,23 +66,23 @@
         <rect x="-21" y="-110" width="42" height="110" rx="4" fill="#d64e43"/>
         <rect x="-21" y="-110" width="42" height="110" fill="url(#ridges)"/>
       </g>
-      <text x="0" y="-120" text-anchor="middle" fill="#ac3428" font-weight="750" font-size="24">14</text>
+      <text x="0" y="-120" text-anchor="middle" fill="#ac3428" font-weight="750" font-size="24">15</text>
       <text x="0" y="37" text-anchor="middle" fill="#ac3428" font-weight="600" font-size="21">周五</text>
     </g>
 <g transform="translate(468,230)">
       <g class="bar" style="animation-delay:275ms">
-        <rect x="-21" y="-86" width="42" height="86" rx="4" fill="#7055ad"/>
-        <rect x="-21" y="-86" width="42" height="86" fill="url(#ridges)"/>
+        <rect x="-21" y="-88" width="42" height="88" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-88" width="42" height="88" fill="url(#ridges)"/>
       </g>
-      <text x="0" y="-96" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">11</text>
+      <text x="0" y="-98" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">12</text>
       <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周六</text>
     </g>
 <g transform="translate(546,230)">
       <g class="bar" style="animation-delay:330ms">
-        <rect x="-21" y="-79" width="42" height="79" rx="4" fill="#7055ad"/>
-        <rect x="-21" y="-79" width="42" height="79" fill="url(#ridges)"/>
+        <rect x="-21" y="-81" width="42" height="81" rx="4" fill="#7055ad"/>
+        <rect x="-21" y="-81" width="42" height="81" fill="url(#ridges)"/>
       </g>
-      <text x="0" y="-89" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">10</text>
+      <text x="0" y="-91" text-anchor="middle" fill="#372657" font-weight="750" font-size="24">11</text>
       <text x="0" y="37" text-anchor="middle" fill="#514366" font-weight="600" font-size="21">周日</text>
     </g>
 <g transform="translate(780 24)"><g class="engine"><g shape-rendering="crispEdges" transform="scale(3)">
